@@ -1,0 +1,26 @@
+# Archivos de bloqueo temporales de KiCad
+*.lck
+~*.lck
+
+# Historial local del editor (ej. Local History en VS Code)
+.history/
+open_controler_thermal/thermal/.history/
+
+# Copias de seguridad y archivos temporales habituales de KiCad
+*.bak
+*-bak
+*-save.kicad_pcb
+*-save.kicad_sch
+*.000
+*.tmp
+*.log
+*.rpt
+*.drl
+*.gbr
+*.pos
+
+# Archivos del sistema en Linux
+*~
+.DS_Store
+Thumbs.db
+
