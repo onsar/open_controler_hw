@@ -1,4 +1,5 @@
 (fp_lib_table
-  (lib (name Raspberry-Pi-4-library-for-kicad)(type KiCad)(uri /home/oscar/git/onsar/open_controler_hw/open_controler_digital/Raspberry-Pi-4-library-for-kicad)(options "")(descr ""))
-  (lib (name Digital)(type KiCad)(uri /home/oscar/git/open_controler_hw/open_controler_thermal/thermal/digital.pretty)(options "")(descr ""))
+	(version 7)
+	(lib (name "Raspberry-Pi-4-library-for-kicad") (type "KiCad") (uri "${KIPRJMOD}/Raspberry-Pi-4-library-for-kicad") (options "") (descr "") (disabled))
+	(lib (name "Digital") (type "KiCad") (uri "${KIPRJMOD}/digital.pretty") (options "") (descr ""))
 )

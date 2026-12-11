@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Raspberry-Pi-4-library-for-kicad") (type "KiCad") (uri "${KIPRJMOD}/Raspberry-Pi-4-library-for-kicad") (options "") (descr "") (disabled))
+	(lib (name "Digital") (type "KiCad") (uri "${KIPRJMOD}/digital.pretty") (options "") (descr "") (disabled))
+)
