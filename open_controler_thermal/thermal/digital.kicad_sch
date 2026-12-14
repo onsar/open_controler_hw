@@ -4756,6 +4756,10 @@
 		(uuid "f10d16aa-7529-4270-b492-0f83ef899fcd")
 	)
 	(no_connect
+		(at 257.81 58.42)
+		(uuid "0267d9cc-6b3b-4c0d-a44f-c40c596f7f28")
+	)
+	(no_connect
 		(at 80.264 35.052)
 		(uuid "089ded74-29dc-43e9-afb2-60b0b5cfae90")
 	)
@@ -4798,6 +4802,10 @@
 	(no_connect
 		(at 215.9 68.58)
 		(uuid "3eb33428-647e-4bf5-8e3d-005c16e338bb")
+	)
+	(no_connect
+		(at 215.9 55.88)
+		(uuid "3fe9915b-e93b-46e8-a8b7-ca278ef1354b")
 	)
 	(no_connect
 		(at 106.68 45.212)
@@ -6367,7 +6375,7 @@
 			)
 		)
 	)
-	(global_label "jD00"
+	(global_label "jD04"
 		(shape input)
 		(at 172.085 39.37 180)
 		(effects
@@ -6411,29 +6419,7 @@
 			)
 		)
 	)
-	(global_label "o18"
-		(shape input)
-		(at 267.97 45.72 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "320dd96b-e5b7-4f54-bad1-f9d669a698c1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 267.97 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "jD12"
+	(global_label "jD18"
 		(shape input)
 		(at 172.085 49.53 180)
 		(effects
@@ -6477,7 +6463,7 @@
 			)
 		)
 	)
-	(global_label "D12"
+	(global_label "D18"
 		(shape input)
 		(at 208.788 134.112 0)
 		(effects
@@ -6521,7 +6507,7 @@
 			)
 		)
 	)
-	(global_label "jD00"
+	(global_label "jD04"
 		(shape input)
 		(at 96.774 162.433 180)
 		(effects
@@ -6587,7 +6573,7 @@
 			)
 		)
 	)
-	(global_label "jD12"
+	(global_label "jD18"
 		(shape input)
 		(at 190.627 134.112 180)
 		(effects
@@ -7313,40 +7299,18 @@
 			)
 		)
 	)
-	(global_label "o04"
+	(global_label "D04"
 		(shape input)
-		(at 267.97 55.88 0)
+		(at 257.81 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "9f7b31fd-d68e-41b4-a6ae-cb3d7a7dbd34")
+		(uuid "9e42518b-4441-4791-b737-d57091eb3c72")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 267.97 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "D12"
-		(shape input)
-		(at 215.9 55.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a0f2fe2f-1fb4-4b7e-815a-b8627e2e2788")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 215.9 55.88 0)
+			(at 257.81 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7511,28 +7475,6 @@
 			)
 		)
 	)
-	(global_label "D00"
-		(shape input)
-		(at 257.81 58.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "bb70197a-4030-45f7-895d-0536c471108a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 257.81 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "A35"
 		(shape input)
 		(at 215.9 38.1 180)
@@ -7567,6 +7509,28 @@
 		(uuid "bbf89101-8c07-4374-b394-4cd3f42f526f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 24.13 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "D18"
+		(shape input)
+		(at 257.81 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bc7571f7-3944-4446-b36e-b54eed6b12bb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 257.81 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8391,7 +8355,7 @@
 			)
 		)
 	)
-	(global_label "D00"
+	(global_label "D04"
 		(shape input)
 		(at 114.935 162.433 0)
 		(effects
@@ -16711,84 +16675,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 262.89 45.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3d8b0e21-f590-47b7-a270-27f3944ad53e")
-		(property "Reference" "JP3"
-			(at 259.334 44.704 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "18"
-			(at 265.938 44.704 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 262.89 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 262.89 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 262.89 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8ab0b25d-ada5-4b16-ae5f-acc1b75a6e0e")
-		)
-		(pin "2"
-			(uuid "f3d76a00-09b3-4b2d-b4e5-33ca081015ab")
-		)
-		(instances
-			(project "digital"
-				(path "/cd196bc5-5e8a-4026-9d55-001df8c6795c"
-					(reference "JP3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "Conn_01x19_1")
 		(lib_id "Connector_Generic:Conn_01x19")
 		(at 220.98 48.26 0)
@@ -16994,84 +16880,6 @@
 			(project "digital"
 				(path "/cd196bc5-5e8a-4026-9d55-001df8c6795c"
 					(reference "JP5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 262.89 55.88 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "92764145-d832-4233-9945-a423e881f26e")
-		(property "Reference" "JP7"
-			(at 259.334 54.864 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "04"
-			(at 266.192 54.864 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 262.89 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 262.89 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 262.89 55.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d5cec163-b046-475d-aaa3-384cb65b4a7b")
-		)
-		(pin "2"
-			(uuid "9248774e-558a-4c0f-8bb3-9ffe9dd5b968")
-		)
-		(instances
-			(project "digital"
-				(path "/cd196bc5-5e8a-4026-9d55-001df8c6795c"
-					(reference "JP7")
 					(unit 1)
 				)
 			)
