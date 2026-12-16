@@ -4296,17 +4296,6 @@
 		)
 		(uuid "17b9a51e-1735-4d3a-8945-556832bc2971")
 	)
-	(text "Reserved"
-		(exclude_from_sim no)
-		(at 99.822 55.372 0)
-		(effects
-			(font
-				(size 0.9906 0.9906)
-			)
-			(justify left bottom)
-		)
-		(uuid "18bc5613-0d6e-4839-bd8c-58327628cb30")
-	)
 	(text "IOT_1"
 		(exclude_from_sim no)
 		(at 80.518 68.072 0)
@@ -4505,17 +4494,6 @@
 		)
 		(uuid "83c9efb4-0f32-49ff-b2e5-467e0447c2c6")
 	)
-	(text "GPIO_12"
-		(exclude_from_sim no)
-		(at 99.822 60.452 0)
-		(effects
-			(font
-				(size 0.9906 0.9906)
-			)
-			(justify left bottom)
-		)
-		(uuid "85046fc5-818d-4d38-8ea9-aebeea8c29cc")
-	)
 	(text "GND"
 		(exclude_from_sim no)
 		(at 80.518 32.512 0)
@@ -4592,17 +4570,6 @@
 			(justify left bottom)
 		)
 		(uuid "b0b5a4ff-3da8-4d93-91c4-fe6fd17516f8")
-	)
-	(text "GPIO_8"
-		(exclude_from_sim no)
-		(at 99.822 50.292 0)
-		(effects
-			(font
-				(size 0.9906 0.9906)
-			)
-			(justify left bottom)
-		)
-		(uuid "b28f8ff5-11ac-49f0-903b-3dc55024eb12")
 	)
 	(text "3v3"
 		(exclude_from_sim no)
@@ -4704,6 +4671,12 @@
 		(uuid "fc9735d1-013c-4a40-a393-f2365238d5d3")
 	)
 	(junction
+		(at 35.56 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "03bab685-0fed-4769-9788-349341b022c9")
+	)
+	(junction
 		(at 111.76 105.791)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4758,12 +4731,6 @@
 		(uuid "38e2e18d-ae3a-4584-8d7a-d0b4be2bca86")
 	)
 	(junction
-		(at 48.768 105.791)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3b160e3d-9a22-4cae-95cb-303555d669ef")
-	)
-	(junction
 		(at 130.937 105.791)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4792,6 +4759,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5a20f8ad-d553-4296-976b-a390d4d192a9")
+	)
+	(junction
+		(at 48.26 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "89b709bf-ff8d-4e57-aa23-3963bd6b51eb")
 	)
 	(junction
 		(at 100.711 163.83)
@@ -4889,38 +4862,32 @@
 		(color 0 0 0 0)
 		(uuid "f069cebe-9262-400d-a7d1-e953424bc775")
 	)
-	(junction
-		(at 36.449 105.791)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f10d16aa-7529-4270-b492-0f83ef899fcd")
-	)
 	(no_connect
 		(at 257.81 58.42)
 		(uuid "0267d9cc-6b3b-4c0d-a44f-c40c596f7f28")
 	)
 	(no_connect
-		(at 80.264 35.052)
+		(at 80.01 35.56)
 		(uuid "089ded74-29dc-43e9-afb2-60b0b5cfae90")
 	)
 	(no_connect
-		(at 80.264 22.352)
+		(at 80.01 22.86)
 		(uuid "0d5ac78a-3976-4c82-b07d-6c17718dd137")
 	)
 	(no_connect
-		(at 80.264 50.292)
+		(at 80.01 50.8)
 		(uuid "0dc0690b-cbec-43c1-8813-4bb2cc9fc094")
 	)
 	(no_connect
-		(at 106.68 70.612)
-		(uuid "13d8032e-b58d-4591-92cd-64ec35ede4e7")
+		(at 106.68 66.04)
+		(uuid "0fd6322a-e84c-4fcc-ab05-4dc2b1d9519f")
 	)
 	(no_connect
-		(at 80.264 60.452)
+		(at 80.01 60.96)
 		(uuid "1ba92512-42a9-49a6-8a72-933a205d6917")
 	)
 	(no_connect
-		(at 80.264 29.972)
+		(at 80.01 30.48)
 		(uuid "1c765a23-f0bc-4b3f-9c11-435594cce078")
 	)
 	(no_connect
@@ -4928,15 +4895,15 @@
 		(uuid "1dce6b68-6b4e-4039-bfc1-3e1c325c0c97")
 	)
 	(no_connect
-		(at 80.264 47.752)
+		(at 80.01 48.26)
 		(uuid "1eae5abd-15eb-4d9a-adcd-414703432841")
 	)
 	(no_connect
-		(at 106.68 68.072)
-		(uuid "20a787bc-1ac0-4b08-9622-a6e0496ef3f2")
+		(at 80.01 40.64)
+		(uuid "2f0a3707-3b6d-428c-b552-e4da66a57f73")
 	)
 	(no_connect
-		(at 80.264 62.992)
+		(at 80.01 63.5)
 		(uuid "3c64a8c4-3dfe-47dc-a212-5c31de8313a4")
 	)
 	(no_connect
@@ -4948,23 +4915,19 @@
 		(uuid "3fe9915b-e93b-46e8-a8b7-ca278ef1354b")
 	)
 	(no_connect
-		(at 106.68 45.212)
-		(uuid "413b6ab7-8830-4a60-970c-c02f768c9b94")
+		(at 106.68 45.72)
+		(uuid "4078313f-3ce2-49bd-826d-b5e572c4ac6f")
 	)
 	(no_connect
-		(at 106.68 52.832)
-		(uuid "45a9f02b-4d26-4e8d-8657-89f50c7df4bc")
-	)
-	(no_connect
-		(at 80.264 42.672)
+		(at 80.01 43.18)
 		(uuid "4c1e998e-d887-43e7-aadd-157434fb9caa")
 	)
 	(no_connect
-		(at 106.68 50.292)
-		(uuid "618329e5-d9c5-4066-a1bd-5941a010a1fc")
+		(at 106.68 40.64)
+		(uuid "4f99532d-45ad-4126-b7f9-3c5bb40e05f9")
 	)
 	(no_connect
-		(at 80.264 37.592)
+		(at 80.01 38.1)
 		(uuid "62ae9881-35eb-4eee-a7b8-2063eb0b6703")
 	)
 	(no_connect
@@ -4980,31 +4943,39 @@
 		(uuid "692fe728-95e8-46cf-9408-405d827e8672")
 	)
 	(no_connect
-		(at 80.264 65.532)
+		(at 80.01 66.04)
 		(uuid "70b70acc-2b83-4a8b-a047-9100b34a4e14")
+	)
+	(no_connect
+		(at 106.68 71.12)
+		(uuid "7cfd7e6d-6a4d-45bc-96b4-b2d75e646df5")
 	)
 	(no_connect
 		(at 215.9 27.94)
 		(uuid "849b7d6d-93d1-449b-8339-dbe47091f41e")
 	)
 	(no_connect
-		(at 106.68 60.452)
-		(uuid "8897befe-21c1-49c4-a925-9b2d47b25f6d")
+		(at 106.68 68.58)
+		(uuid "95087738-ca79-48d9-8148-594407a67931")
 	)
 	(no_connect
-		(at 80.264 55.372)
+		(at 80.01 55.88)
 		(uuid "a3068d16-aa44-4876-987b-574822e5953e")
 	)
 	(no_connect
-		(at 106.68 65.532)
-		(uuid "a5a35a0d-24d4-48c7-a739-d4ae4493ce53")
+		(at 106.68 53.34)
+		(uuid "a51f9dcd-37f8-4e94-a668-182521240e20")
+	)
+	(no_connect
+		(at 106.68 60.96)
+		(uuid "a7367c01-a488-4aa3-b13c-ff0dc5f227ce")
 	)
 	(no_connect
 		(at 257.81 71.12)
 		(uuid "a9e7bb82-89a7-4304-966b-0b8d7af6c713")
 	)
 	(no_connect
-		(at 80.264 57.912)
+		(at 80.01 58.42)
 		(uuid "adf472e7-02dc-4165-8d50-fb39859ff71a")
 	)
 	(no_connect
@@ -5012,7 +4983,7 @@
 		(uuid "b808556c-5123-4913-9027-f3c072230f2d")
 	)
 	(no_connect
-		(at 80.264 45.212)
+		(at 80.01 45.72)
 		(uuid "bf009995-70af-4f3f-b18c-208dcc9789d4")
 	)
 	(no_connect
@@ -5020,15 +4991,23 @@
 		(uuid "c9bc302d-c2a1-48f2-9460-7e53d5382bcc")
 	)
 	(no_connect
+		(at 106.68 50.8)
+		(uuid "dec654e8-c250-4fa2-99c7-a4da501964e4")
+	)
+	(no_connect
 		(at 257.81 35.56)
 		(uuid "e1bf3d43-ffae-4cf6-9d50-605857b9bb37")
 	)
 	(no_connect
-		(at 106.68 55.372)
-		(uuid "f14e61d0-2f1a-4f83-8f8c-a1301e854ff9")
+		(at 106.68 55.88)
+		(uuid "e4191eb3-6ff1-4ce5-b4ea-2fb5dc1ea632")
 	)
 	(no_connect
-		(at 80.264 68.072)
+		(at 106.68 35.56)
+		(uuid "ea2e0bfd-2652-4453-8598-9133bfe46259")
+	)
+	(no_connect
+		(at 80.01 68.58)
 		(uuid "f200499e-decc-43b9-b7b3-876b8d00bc54")
 	)
 	(wire
@@ -5073,13 +5052,23 @@
 	)
 	(wire
 		(pts
-			(xy 99.822 22.352) (xy 106.68 22.352)
+			(xy 80.01 35.56) (xy 87.63 35.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "07d66820-49d9-4780-860a-c514b3b7cf92")
+		(uuid "0865fda3-1d49-4471-bca0-44ffc01445b2")
+	)
+	(wire
+		(pts
+			(xy 100.33 48.26) (xy 106.68 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b9527b0-40c0-4422-9612-1be157eeae33")
 	)
 	(wire
 		(pts
@@ -5100,6 +5089,16 @@
 			(type default)
 		)
 		(uuid "0d0ace6b-ed54-434c-8074-698c9bb43e85")
+	)
+	(wire
+		(pts
+			(xy 80.01 71.12) (xy 87.63 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d488d7b-6ec9-4b61-bc20-8d3117a0d3bb")
 	)
 	(wire
 		(pts
@@ -5153,16 +5152,6 @@
 	)
 	(wire
 		(pts
-			(xy 80.264 37.592) (xy 87.122 37.592)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ae781ad-636c-400d-9eb1-9e7883f3fef0")
-	)
-	(wire
-		(pts
 			(xy 67.691 163.83) (xy 64.516 163.83)
 		)
 		(stroke
@@ -5190,36 +5179,6 @@
 			(type default)
 		)
 		(uuid "21b68804-1528-4e37-9ffe-92a263568b84")
-	)
-	(wire
-		(pts
-			(xy 99.822 42.672) (xy 106.68 42.672)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23ead633-8fbf-4e96-98ab-eb8484030023")
-	)
-	(wire
-		(pts
-			(xy 80.264 60.452) (xy 87.122 60.452)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "25248119-d487-465d-8e13-0a9a95bc543f")
-	)
-	(wire
-		(pts
-			(xy 99.822 35.052) (xy 106.68 35.052)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "25615bf4-8b69-43ed-ab3d-6cc29949b332")
 	)
 	(wire
 		(pts
@@ -5253,6 +5212,26 @@
 	)
 	(wire
 		(pts
+			(xy 80.01 38.1) (xy 87.63 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f5f65f9-76fe-480b-b8fa-5e0d3091d70a")
+	)
+	(wire
+		(pts
+			(xy 80.01 55.88) (xy 87.63 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fb975d3-e761-4391-b3a2-a6be4e65bca7")
+	)
+	(wire
+		(pts
 			(xy 38.608 134.112) (xy 36.449 134.112)
 		)
 		(stroke
@@ -5260,16 +5239,6 @@
 			(type default)
 		)
 		(uuid "317602d0-6f97-4c6d-9393-4987a442ea0d")
-	)
-	(wire
-		(pts
-			(xy 80.264 32.512) (xy 87.122 32.512)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "32593fdb-c82c-4aa8-8289-663949139a62")
 	)
 	(wire
 		(pts
@@ -5293,27 +5262,17 @@
 	)
 	(wire
 		(pts
-			(xy 80.264 42.672) (xy 87.122 42.672)
+			(xy 100.33 50.8) (xy 106.68 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "358be1ad-d482-428d-8be7-819d6bece458")
-	)
-	(wire
-		(pts
-			(xy 38.608 105.791) (xy 36.449 105.791)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3633a7bd-50a1-4a80-9819-4f839a67c4e4")
+		(uuid "39459363-6478-4e73-8cde-94bdd5acdee7")
 	)
 	(polyline
 		(pts
-			(xy 106.934 19.685) (xy 106.934 72.517)
+			(xy 106.934 20.193) (xy 106.934 73.025)
 		)
 		(stroke
 			(width 0)
@@ -5333,16 +5292,6 @@
 	)
 	(wire
 		(pts
-			(xy 80.264 40.132) (xy 87.122 40.132)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ec1c5b5-d408-4882-87f2-8b2b9bbfc477")
-	)
-	(wire
-		(pts
 			(xy 55.88 20.32) (xy 55.88 22.86)
 		)
 		(stroke
@@ -5353,33 +5302,13 @@
 	)
 	(wire
 		(pts
-			(xy 99.822 24.892) (xy 106.68 24.892)
+			(xy 48.26 105.41) (xy 50.8 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3f3b7057-f618-4740-8c56-eed3fcfb58b3")
-	)
-	(wire
-		(pts
-			(xy 80.264 45.212) (xy 87.122 45.212)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "403df586-5f07-4467-99e9-1446b11c1c91")
-	)
-	(wire
-		(pts
-			(xy 80.264 22.352) (xy 87.122 22.352)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44ad895f-7837-4528-ac91-033717b90ab9")
+		(uuid "419c0e5b-6158-4ae4-88e0-20dfd983bcbd")
 	)
 	(wire
 		(pts
@@ -5393,13 +5322,23 @@
 	)
 	(wire
 		(pts
-			(xy 46.228 105.791) (xy 48.768 105.791)
+			(xy 100.33 55.88) (xy 106.68 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4f13e184-3747-459f-8839-887b35b2fffd")
+		(uuid "47ff689e-96b8-46bc-bf3a-baa8651dd135")
+	)
+	(wire
+		(pts
+			(xy 80.01 45.72) (xy 87.63 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e865b5c-88c3-4ca5-9262-016c94a46a1f")
 	)
 	(wire
 		(pts
@@ -5410,6 +5349,16 @@
 			(type default)
 		)
 		(uuid "50b71edd-e22b-48cf-a5b3-480bf5ddb340")
+	)
+	(wire
+		(pts
+			(xy 80.01 33.02) (xy 87.63 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52136918-f279-48c9-a27c-7aa4e3651b5c")
 	)
 	(polyline
 		(pts
@@ -5423,73 +5372,23 @@
 	)
 	(wire
 		(pts
-			(xy 99.822 57.912) (xy 106.68 57.912)
+			(xy 80.01 68.58) (xy 87.63 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "540c8373-fa15-4365-b72e-a713d97946bc")
+		(uuid "5452e802-3750-4fdc-be9b-86374d2941e8")
 	)
 	(wire
 		(pts
-			(xy 99.822 50.292) (xy 106.68 50.292)
+			(xy 80.01 40.64) (xy 87.63 40.64)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "55ffbf3f-43b5-45d9-880f-ab49e28bf77e")
-	)
-	(wire
-		(pts
-			(xy 80.264 55.372) (xy 87.122 55.372)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "588ee433-7c03-4fa9-8048-54caeaa92c12")
-	)
-	(wire
-		(pts
-			(xy 99.822 68.072) (xy 106.68 68.072)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "59c579b8-a1bc-4296-b65d-332b60b62109")
-	)
-	(wire
-		(pts
-			(xy 99.822 70.612) (xy 106.68 70.612)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b0e3643-d5e2-4719-8658-12173b4045c5")
-	)
-	(wire
-		(pts
-			(xy 80.264 52.832) (xy 87.122 52.832)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e0d8f1d-d734-4763-a678-113f2a22f6d9")
-	)
-	(wire
-		(pts
-			(xy 80.264 24.892) (xy 87.122 24.892)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f62e936-4c9b-4f82-a680-e0a377231777")
+		(uuid "5ec5a5e8-671b-4470-81a4-7bb96f8d6fe8")
 	)
 	(wire
 		(pts
@@ -5513,6 +5412,16 @@
 	)
 	(wire
 		(pts
+			(xy 80.01 25.4) (xy 87.63 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63df65c5-70a2-4e4f-8717-1e9dcb88d563")
+	)
+	(wire
+		(pts
 			(xy 80.01 163.83) (xy 83.82 163.83)
 		)
 		(stroke
@@ -5520,26 +5429,6 @@
 			(type default)
 		)
 		(uuid "6431583f-7ac6-45d4-b871-a877847d81b4")
-	)
-	(wire
-		(pts
-			(xy 99.822 62.992) (xy 106.68 62.992)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "653a91d6-9b9c-4fcd-92c1-7a0a0da9d349")
-	)
-	(wire
-		(pts
-			(xy 36.449 105.791) (xy 33.274 105.791)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "65a26f91-a8e1-452c-9ae6-df96b07631b9")
 	)
 	(wire
 		(pts
@@ -5563,13 +5452,13 @@
 	)
 	(wire
 		(pts
-			(xy 80.264 29.972) (xy 87.122 29.972)
+			(xy 80.01 43.18) (xy 87.63 43.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6ab36ff1-7d54-41a7-8441-ca41f37e2b16")
+		(uuid "6917d400-f795-451f-b3b2-dd884bc910bf")
 	)
 	(wire
 		(pts
@@ -5593,33 +5482,13 @@
 	)
 	(wire
 		(pts
-			(xy 80.264 47.752) (xy 87.122 47.752)
+			(xy 80.01 60.96) (xy 87.63 60.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6e15950b-d498-43b7-baf0-10339930b00a")
-	)
-	(wire
-		(pts
-			(xy 99.822 60.452) (xy 106.68 60.452)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "71cada8e-dea9-4f27-912f-cbc1146b7253")
-	)
-	(wire
-		(pts
-			(xy 99.822 47.752) (xy 106.68 47.752)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "72283f6e-b43b-46fb-ae73-00f4eb199e59")
+		(uuid "70525708-cb67-4ecd-869d-8fdfcd64c5dc")
 	)
 	(wire
 		(pts
@@ -5630,6 +5499,16 @@
 			(type default)
 		)
 		(uuid "727b54f9-dc51-4034-9a6d-69ce68626034")
+	)
+	(wire
+		(pts
+			(xy 100.33 71.12) (xy 106.68 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7350161d-4cf5-4a05-be91-b8f40142b4d2")
 	)
 	(wire
 		(pts
@@ -5650,6 +5529,26 @@
 			(type default)
 		)
 		(uuid "7515d942-e480-4ba1-9aa6-353ec2f70df6")
+	)
+	(wire
+		(pts
+			(xy 100.33 33.02) (xy 106.68 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "754dda1e-8d56-4046-a804-c7e4f246f194")
+	)
+	(wire
+		(pts
+			(xy 80.01 27.94) (xy 87.63 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76b0ee3d-276c-4fcd-80b2-8daa99e51cad")
 	)
 	(wire
 		(pts
@@ -5683,33 +5582,63 @@
 	)
 	(wire
 		(pts
-			(xy 99.822 65.532) (xy 106.68 65.532)
+			(xy 80.01 22.86) (xy 87.63 22.86)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "842f38ed-5841-4ed8-b2d9-f9dea5d46922")
+		(uuid "8588b614-57a5-4d32-a18c-f4091a14a7f5")
 	)
 	(wire
 		(pts
-			(xy 99.822 32.512) (xy 106.68 32.512)
+			(xy 100.33 40.64) (xy 106.68 40.64)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "88ebeca2-c6d2-4ac3-a46c-4025c427163b")
+		(uuid "85d5d045-867a-4b24-be69-a788fd1bbb66")
+	)
+	(wire
+		(pts
+			(xy 45.72 105.41) (xy 48.26 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a41eb14-a478-4e08-b3c9-aa164f9b3fb1")
 	)
 	(polyline
 		(pts
-			(xy 113.792 18.415) (xy 113.792 72.517)
+			(xy 113.792 18.923) (xy 113.792 73.025)
 		)
 		(stroke
 			(width 0)
 			(type dash)
 		)
 		(uuid "900c84b6-72e2-4896-a2f1-56dfcb62d797")
+	)
+	(wire
+		(pts
+			(xy 100.33 60.96) (xy 106.68 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "915c8387-d15b-4e89-b99b-98bd5707aa54")
+	)
+	(wire
+		(pts
+			(xy 100.33 35.56) (xy 106.68 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "930226d1-6069-4dfd-bd07-8b99b32d035a")
 	)
 	(wire
 		(pts
@@ -5723,23 +5652,33 @@
 	)
 	(wire
 		(pts
-			(xy 80.264 70.612) (xy 87.122 70.612)
+			(xy 100.33 27.94) (xy 106.68 27.94)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9467e66c-6137-4846-94f1-379826d52df9")
+		(uuid "96ca8e4f-fcbb-441c-bf34-195474448c54")
 	)
 	(wire
 		(pts
-			(xy 99.822 27.432) (xy 106.68 27.432)
+			(xy 100.33 58.42) (xy 106.68 58.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9a3760de-aaf5-4d68-a3cd-315c0e606ddd")
+		(uuid "99459ebc-979e-4e81-b6d8-b370dad65c24")
+	)
+	(wire
+		(pts
+			(xy 100.33 43.18) (xy 106.68 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99603d08-ffd4-4e73-8838-32d3338442a9")
 	)
 	(wire
 		(pts
@@ -5823,6 +5762,16 @@
 	)
 	(wire
 		(pts
+			(xy 80.01 63.5) (xy 87.63 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8405aab-fb1a-4fd5-b9a6-2284221ca25e")
+	)
+	(wire
+		(pts
 			(xy 237.49 133.35) (xy 240.03 133.35)
 		)
 		(stroke
@@ -5853,13 +5802,13 @@
 	)
 	(wire
 		(pts
-			(xy 99.822 45.212) (xy 106.68 45.212)
+			(xy 100.33 25.4) (xy 106.68 25.4)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b6044d96-03bc-4a41-b826-c333a37fdc06")
+		(uuid "b565afb7-64b3-41fb-919f-10ebd029085d")
 	)
 	(wire
 		(pts
@@ -5873,13 +5822,23 @@
 	)
 	(wire
 		(pts
-			(xy 99.822 29.972) (xy 106.68 29.972)
+			(xy 80.01 53.34) (xy 87.63 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bb9bd76d-9f8d-4c7e-aee1-0d8829dea542")
+		(uuid "bdcb5b26-ce06-445b-acc0-0935e20c1104")
+	)
+	(wire
+		(pts
+			(xy 80.01 30.48) (xy 87.63 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3a745b5-d429-4813-a875-f31903f92f68")
 	)
 	(wire
 		(pts
@@ -5893,6 +5852,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 63.5) (xy 106.68 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c782834c-d7c9-402d-b84b-7139125a1c95")
+	)
+	(wire
+		(pts
 			(xy 69.977 134.112) (xy 67.818 134.112)
 		)
 		(stroke
@@ -5903,16 +5872,6 @@
 	)
 	(wire
 		(pts
-			(xy 99.822 37.592) (xy 106.68 37.592)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cfebedc7-1b32-4950-8506-bc96d0a031d3")
-	)
-	(wire
-		(pts
 			(xy 36.449 134.112) (xy 33.274 134.112)
 		)
 		(stroke
@@ -5920,16 +5879,6 @@
 			(type default)
 		)
 		(uuid "d227832c-c53c-42c5-9108-5766f1efa704")
-	)
-	(wire
-		(pts
-			(xy 80.264 57.912) (xy 87.122 57.912)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d27f0a99-61e6-492d-bb94-0a9aef1c63e3")
 	)
 	(wire
 		(pts
@@ -5953,16 +5902,6 @@
 	)
 	(wire
 		(pts
-			(xy 80.264 27.432) (xy 87.122 27.432)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d6d17156-a76c-4e91-9a74-302777d66d4c")
-	)
-	(wire
-		(pts
 			(xy 172.212 105.791) (xy 174.752 105.791)
 		)
 		(stroke
@@ -5973,13 +5912,33 @@
 	)
 	(wire
 		(pts
-			(xy 80.264 50.292) (xy 87.122 50.292)
+			(xy 80.01 48.26) (xy 87.63 48.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d9c3475e-3697-419a-88fb-4c7c41fc6bdf")
+		(uuid "d837d404-769c-4beb-8cdc-4436879b36d6")
+	)
+	(wire
+		(pts
+			(xy 35.56 105.41) (xy 38.1 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d91cc7cf-361c-4c39-a2d3-0a363015b87e")
+	)
+	(wire
+		(pts
+			(xy 100.33 22.86) (xy 106.68 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9c25c34-dbaa-4dd4-ae9c-3e78c9f692e6")
 	)
 	(wire
 		(pts
@@ -5990,16 +5949,6 @@
 			(type default)
 		)
 		(uuid "da328ae8-cf31-4f73-88d3-8cb2e6c0f631")
-	)
-	(wire
-		(pts
-			(xy 80.264 65.532) (xy 87.122 65.532)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dbe6d295-b307-414f-a7ab-2dda88c5b1d3")
 	)
 	(wire
 		(pts
@@ -6033,73 +5982,103 @@
 	)
 	(wire
 		(pts
-			(xy 80.264 68.072) (xy 87.122 68.072)
+			(xy 80.01 58.42) (xy 87.63 58.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e2d4e08a-aaa2-483c-a7d0-766f2c220b8c")
+		(uuid "df7a4452-0c74-4ff2-8249-d54d8cce521f")
 	)
 	(wire
 		(pts
-			(xy 80.264 35.052) (xy 87.122 35.052)
+			(xy 33.02 105.41) (xy 35.56 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e68ddf40-3806-4818-8926-92165992f181")
+		(uuid "e68eae1e-258a-4b83-bd76-16ed9effa910")
 	)
 	(wire
 		(pts
-			(xy 80.264 62.992) (xy 87.122 62.992)
+			(xy 80.01 66.04) (xy 87.63 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ed9d6675-ef67-4772-96e7-969726c96977")
+		(uuid "edeb0b24-5250-4353-b848-41f0943c39e9")
 	)
 	(wire
 		(pts
-			(xy 99.822 52.832) (xy 106.68 52.832)
+			(xy 100.33 53.34) (xy 106.68 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ef0badfa-1c5b-4161-bd47-5074968b0ed2")
+		(uuid "f154d1d3-ae38-4149-83a1-103b01fcb6f0")
 	)
 	(wire
 		(pts
-			(xy 99.822 55.372) (xy 106.68 55.372)
+			(xy 100.33 38.1) (xy 106.68 38.1)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f3e74448-98f2-4ced-a49f-38f24054efd2")
+		(uuid "f17efbfb-79ed-4f4a-8768-51df23c1276f")
 	)
 	(wire
 		(pts
-			(xy 48.768 105.791) (xy 51.435 105.791)
+			(xy 100.33 30.48) (xy 106.68 30.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f4e4a26b-39f1-4df5-a2a8-d96fff1d9f85")
+		(uuid "f1d2cf4c-a3f8-4d49-b20e-674b65129c00")
 	)
 	(wire
 		(pts
-			(xy 99.822 40.132) (xy 106.68 40.132)
+			(xy 80.01 50.8) (xy 87.63 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fb119926-97cb-4d6b-8328-97d9fbc3b30b")
+		(uuid "f20dad00-6119-4b31-9553-973a74ce2747")
+	)
+	(wire
+		(pts
+			(xy 100.33 45.72) (xy 106.68 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f98add12-7d59-4bf7-9e43-27b7bf75f0ce")
+	)
+	(wire
+		(pts
+			(xy 100.33 66.04) (xy 106.68 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa2de560-baf7-408d-af77-b6c8996e307a")
+	)
+	(wire
+		(pts
+			(xy 100.33 68.58) (xy 106.68 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fecb8f4e-7cee-4064-8651-6b16a42aaa48")
 	)
 	(global_label "SCL"
 		(shape input)
@@ -6279,7 +6258,7 @@
 	)
 	(global_label "TXD"
 		(shape input)
-		(at 106.68 29.972 0)
+		(at 106.68 30.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6288,7 +6267,7 @@
 		)
 		(uuid "1b100dfe-a97c-4dca-8969-a0e1d3ea5a04")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.68 29.972 0)
+			(at 106.68 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6345,7 +6324,7 @@
 	)
 	(global_label "RXD"
 		(shape input)
-		(at 106.68 32.512 0)
+		(at 106.68 33.02 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6354,7 +6333,7 @@
 		)
 		(uuid "1f156927-71ef-4d8d-aab0-fc345506f687")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.68 32.512 0)
+			(at 106.68 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6367,7 +6346,7 @@
 	)
 	(global_label "A36"
 		(shape input)
-		(at 51.435 105.791 0)
+		(at 50.8 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6376,7 +6355,7 @@
 		)
 		(uuid "2458cfd8-73cb-46b0-9998-3fb22e4dbf81")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 51.435 105.791 0)
+			(at 50.8 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6389,7 +6368,7 @@
 	)
 	(global_label "GND"
 		(shape input)
-		(at 80.264 32.512 180)
+		(at 80.01 33.02 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6398,29 +6377,7 @@
 		)
 		(uuid "25969850-8f09-4522-a0f1-69dffdd71682")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 80.264 32.512 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "o18"
-		(shape input)
-		(at 106.68 40.132 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "261bb9c1-1f6c-4f52-9950-89b839b83191")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.68 40.132 0)
+			(at 80.01 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6499,7 +6456,7 @@
 	)
 	(global_label "5v_1"
 		(shape input)
-		(at 48.768 98.171 90)
+		(at 48.26 97.79 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6508,7 +6465,7 @@
 		)
 		(uuid "2dab6eec-264b-448b-bdf4-64059bc38287")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 48.768 98.171 0)
+			(at 48.26 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6805,31 +6762,9 @@
 			)
 		)
 	)
-	(global_label "o04"
-		(shape input)
-		(at 106.68 35.052 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4f2736c2-40a0-4a26-b2f5-45ecdf55f106")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.68 35.052 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "GND"
 		(shape input)
-		(at 80.264 70.612 180)
+		(at 80.01 71.12 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6838,7 +6773,7 @@
 		)
 		(uuid "512e77b3-e03d-47a3-85e6-7c9e5af97b27")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 80.264 70.612 0)
+			(at 80.01 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6917,7 +6852,7 @@
 	)
 	(global_label "o23"
 		(shape input)
-		(at 106.68 47.752 0)
+		(at 106.68 48.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6926,7 +6861,7 @@
 		)
 		(uuid "64205005-acde-4838-ba2f-da5fdf827589")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.68 47.752 0)
+			(at 106.68 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7313,7 +7248,7 @@
 	)
 	(global_label "SDA"
 		(shape input)
-		(at 80.264 24.892 180)
+		(at 80.01 25.4 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7322,7 +7257,7 @@
 		)
 		(uuid "88bd116d-2ed8-4501-a0a1-d2219c06987c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 80.264 24.892 0)
+			(at 80.01 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7335,7 +7270,7 @@
 	)
 	(global_label "GND"
 		(shape input)
-		(at 106.68 27.432 0)
+		(at 106.68 27.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7344,7 +7279,7 @@
 		)
 		(uuid "8b7f3162-c52a-4d91-8b3e-05ec931aa2e1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.68 27.432 0)
+			(at 106.68 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7467,7 +7402,7 @@
 	)
 	(global_label "GND"
 		(shape input)
-		(at 106.68 62.992 0)
+		(at 106.68 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7476,7 +7411,7 @@
 		)
 		(uuid "a4858825-23a9-48b5-abc5-24cbab7a0b95")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.68 62.992 0)
+			(at 106.68 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7797,7 +7732,7 @@
 	)
 	(global_label "SCL"
 		(shape input)
-		(at 80.264 27.432 180)
+		(at 80.01 27.94 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7806,7 +7741,7 @@
 		)
 		(uuid "c15de011-aeb9-4791-9c5a-c75c03700758")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 80.264 27.432 0)
+			(at 80.01 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7839,31 +7774,9 @@
 			)
 		)
 	)
-	(global_label "o05"
-		(shape input)
-		(at 80.264 40.132 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c486327e-d403-4344-9c74-a52ed5d55f2c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 80.264 40.132 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "5v_1"
 		(shape input)
-		(at 106.68 22.352 0)
+		(at 106.68 22.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7872,7 +7785,7 @@
 		)
 		(uuid "c5a1cb4e-742b-4b4a-84d4-e720a21383bc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.68 22.352 0)
+			(at 106.68 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7995,7 +7908,7 @@
 	)
 	(global_label "jA36"
 		(shape input)
-		(at 33.274 105.791 180)
+		(at 33.02 105.41 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8004,7 +7917,7 @@
 		)
 		(uuid "d1046c36-2134-4c56-9e83-6fe5ba659399")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 33.274 105.791 0)
+			(at 33.02 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8149,7 +8062,7 @@
 	)
 	(global_label "5v_1"
 		(shape input)
-		(at 106.68 24.892 0)
+		(at 106.68 25.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8158,7 +8071,7 @@
 		)
 		(uuid "e0c4d8cd-e6a8-46fc-b086-be0d44be34ae")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.68 24.892 0)
+			(at 106.68 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8171,7 +8084,7 @@
 	)
 	(global_label "GND"
 		(shape input)
-		(at 80.264 52.832 180)
+		(at 80.01 53.34 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8180,7 +8093,7 @@
 		)
 		(uuid "e0cfccfa-618d-4fbc-82b4-4b2b939055f6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 80.264 52.832 0)
+			(at 80.01 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8193,7 +8106,7 @@
 	)
 	(global_label "GND"
 		(shape input)
-		(at 106.68 57.912 0)
+		(at 106.68 58.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8202,7 +8115,7 @@
 		)
 		(uuid "e7216e8b-e159-4983-9c04-b27162072f09")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.68 57.912 0)
+			(at 106.68 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8303,7 +8216,7 @@
 	)
 	(global_label "GND"
 		(shape input)
-		(at 106.68 37.592 0)
+		(at 106.68 38.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8312,7 +8225,7 @@
 		)
 		(uuid "eb4751d1-9569-4153-9063-14702fb2bc6e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.68 37.592 0)
+			(at 106.68 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8457,7 +8370,7 @@
 	)
 	(global_label "o19"
 		(shape input)
-		(at 106.68 42.672 0)
+		(at 106.68 43.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8466,7 +8379,7 @@
 		)
 		(uuid "f748bad5-feb3-400a-8889-0b91504d7b5f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.68 42.672 0)
+			(at 106.68 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8589,7 +8502,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x20_Odd_Even")
-		(at 92.202 45.212 0)
+		(at 92.71 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8599,7 +8512,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000061d21f67")
 		(property "Reference" "J2"
-			(at 93.472 16.8402 0)
+			(at 93.98 17.3482 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8609,7 +8522,7 @@
 			)
 		)
 		(property "Value" "Conn_02x20_Odd_Even"
-			(at 93.472 19.1516 0)
+			(at 93.98 19.6596 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8619,7 +8532,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical"
-			(at 92.202 45.212 0)
+			(at 92.71 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8630,7 +8543,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 92.202 45.212 0)
+			(at 92.71 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8641,7 +8554,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 92.202 45.212 0)
+			(at 92.71 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9533,7 +9446,7 @@
 	)
 	(symbol
 		(lib_id "digital-rescue:C-wat-rescue-digital-rescue")
-		(at 36.449 109.601 0)
+		(at 35.56 109.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9543,7 +9456,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000632dc24c")
 		(property "Reference" "C2"
-			(at 37.084 107.061 0)
+			(at 36.195 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9554,7 +9467,7 @@
 			)
 		)
 		(property "Value" "10nF"
-			(at 37.084 112.141 0)
+			(at 36.195 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9564,8 +9477,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
-			(at 37.4142 113.411 0)
+		(property "Footprint" "Digital:C_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
+			(at 36.5252 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9576,7 +9489,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 36.449 109.601 0)
+			(at 35.56 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9586,7 +9499,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 36.449 109.601 0)
+			(at 35.56 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9612,7 +9525,7 @@
 	)
 	(symbol
 		(lib_id "digital-rescue:R-wat-rescue-digital-rescue")
-		(at 48.768 109.601 180)
+		(at 48.26 109.22 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9622,7 +9535,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000632dc252")
 		(property "Reference" "R13"
-			(at 51.689 111.506 0)
+			(at 51.181 111.125 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9632,7 +9545,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 48.768 109.601 90)
+			(at 48.26 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9641,8 +9554,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
-			(at 50.546 109.601 90)
+		(property "Footprint" "Digital:R_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
+			(at 50.038 109.22 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9653,7 +9566,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.768 109.601 0)
+			(at 48.26 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9663,7 +9576,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 48.768 109.601 0)
+			(at 48.26 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9689,7 +9602,7 @@
 	)
 	(symbol
 		(lib_id "digital-rescue:R-wat-rescue-digital-rescue")
-		(at 42.418 105.791 270)
+		(at 41.91 105.41 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9699,7 +9612,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000632dc258")
 		(property "Reference" "R7"
-			(at 42.418 107.823 90)
+			(at 41.91 107.442 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9709,7 +9622,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 42.418 105.791 90)
+			(at 41.91 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9718,8 +9631,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
-			(at 42.418 104.013 90)
+		(property "Footprint" "Digital:R_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
+			(at 41.91 103.632 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9730,7 +9643,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 42.418 105.791 0)
+			(at 41.91 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9740,7 +9653,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 42.418 105.791 0)
+			(at 41.91 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9766,7 +9679,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 36.449 113.411 0)
+		(at 35.56 113.03 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -9777,7 +9690,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000632dc25e")
 		(property "Reference" "#PWR04"
-			(at 36.449 119.761 0)
+			(at 35.56 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9788,7 +9701,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 36.449 117.221 0)
+			(at 35.56 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9798,7 +9711,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 36.449 113.411 0)
+			(at 35.56 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9808,7 +9721,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 36.449 113.411 0)
+			(at 35.56 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9818,7 +9731,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 36.449 113.411 0)
+			(at 35.56 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9841,7 +9754,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 48.768 113.411 0)
+		(at 48.26 113.03 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -9852,7 +9765,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000632dc264")
 		(property "Reference" "#PWR05"
-			(at 48.768 119.761 0)
+			(at 48.26 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9863,7 +9776,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 48.768 117.221 0)
+			(at 48.26 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9873,7 +9786,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 48.768 113.411 0)
+			(at 48.26 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9883,7 +9796,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.768 113.411 0)
+			(at 48.26 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9893,7 +9806,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 48.768 113.411 0)
+			(at 48.26 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9916,7 +9829,7 @@
 	)
 	(symbol
 		(lib_id "digital-rescue:R-wat-rescue-digital-rescue")
-		(at 48.768 101.981 180)
+		(at 48.26 101.6 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9926,7 +9839,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000632dc26c")
 		(property "Reference" "R1"
-			(at 46.736 101.981 90)
+			(at 46.228 101.6 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9936,7 +9849,7 @@
 			)
 		)
 		(property "Value" "4k7"
-			(at 48.768 101.981 90)
+			(at 48.26 101.6 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9945,8 +9858,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
-			(at 50.546 101.981 90)
+		(property "Footprint" "Digital:R_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
+			(at 50.038 101.6 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9957,7 +9870,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.768 101.981 0)
+			(at 48.26 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9967,7 +9880,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 48.768 101.981 0)
+			(at 48.26 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
